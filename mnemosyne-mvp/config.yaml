@@ -1,0 +1,8 @@
+timezone: Asia/Tokyo
+forecast_dir: forecast
+daily_dir: daily
+plans_dir: plans
+max_plan_lines_in_notification: 12
+notify_title: Mnemosyne
+poll_seconds: 60
+delete_after_run: true
